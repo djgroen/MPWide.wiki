@@ -1,6 +1,6 @@
 MPWide is a light-weight communication library for distributed computing. It is specifically developed to allow message passing over long-distance networks using path-specific optimizations.
 
-# Background
+## Background
 
 The latest version is available here. The 1.0 version of MPWide has been used in the Gravitational Billion Body Project to allow simulations across multiple supercomputers. More information on this can be found at: http://iopscience.iop.org/1749-4699/4/1/015001 and http://arxiv.org/abs/1109.5559. In addition, we used the 1.2.1 version to couple two blood flow codes across a wide area network (http://arxiv.org/abs/1211.2963).
 
