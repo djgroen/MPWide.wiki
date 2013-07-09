@@ -1,3 +1,5 @@
+![MPWide logo](http://ccs.chem.ucl.ac.uk/~derek/MPWide-small.png)
+
 MPWide is a light-weight communication library for distributed computing. It is specifically developed to allow message passing over long-distance networks using path-specific optimizations.
 
 ## Background
