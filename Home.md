@@ -14,4 +14,4 @@ We have also published a paper specifically about MPWide in Computational Scienc
 
 We provide basic documentation in the paper on MPWide, as well as in the README supplied with the code. In addition, we have held a tutorial session during the MAPPER Summer School in Barcelona in 2013. The content of that tutorial can be found at: http://www.mapper-project.eu/web/guest/mpwide1.
 
-An MPWide tutorial can be found at: http://www.mapper-project.eu/web/guest/mpwide1
+We presented the first MPWide tutorial at the MAPPER Summer School in Barcelona. The instructions for the tutorial can be found at: http://www.mapper-project.eu/web/guest/mpwide1
