@@ -21,11 +21,12 @@ We recommend citing MPWide as follows:
 Groen, D, Rieder, S and Portegies Zwart, S 2013. MPWide: a light-weight library for efficient message passing over wide area networks. Journal of Open Research Software 1(1):e9, DOI: http://dx.doi.org/10.5334/jors.ah
 
 BibTeX:
-> @article{mpwideJORS,
->	author = {Derek Groen and Steven Rieder and Simon Portegies Zwart},
->	title = {MPWide: a light-weight library for efficient message passing over wide area networks},
->	journal = {Journal of Open Research Software},
->	volume = {1},
->	number = {1},
->	year = {2013}
-> }
+
+`@article{mpwideJORS,
+	author = {Groen, D. and Rieder, S. and Portegies Zwart, S.},
+	title = {MPWide: a light-weight library for efficient message passing over wide area networks},
+	journal = {Journal of Open Research Software},
+	volume = {1},
+	number = {1},
+	year = {2013}
+}`
