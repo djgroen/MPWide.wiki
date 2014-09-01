@@ -22,7 +22,8 @@ Groen, D, Rieder, S and Portegies Zwart, S 2013. MPWide: a light-weight library 
 
 BibTeX:
 
-`@article{mpwideJORS,
+`
+@article{mpwideJORS,
 
 	author = {Groen, D. and Rieder, S. and Portegies Zwart, S.},
 
@@ -35,4 +36,5 @@ BibTeX:
 	number = {1},
 
 	year = {2013}
-}`
+}
+`
