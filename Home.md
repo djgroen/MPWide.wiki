@@ -23,7 +23,6 @@ Groen, D, Rieder, S and Portegies Zwart, S 2013. MPWide: a light-weight library 
 
 
 BibTeX:
-`
 
     @article{mpwideJORS,
 
@@ -40,5 +39,3 @@ BibTeX:
       year = {2013}
 
     }
-
-`
