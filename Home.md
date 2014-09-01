@@ -15,3 +15,17 @@ We have also published a paper specifically about MPWide in Computational Scienc
 ## Documentation
 
 We provide basic documentation in the paper on MPWide, as well as in the User Manual supplied with the code. In addition, we have held a tutorial session during the MAPPER Summer School in Barcelona in 2013. The content of that tutorial can be found at: http://www.mapper-project.eu/web/guest/mpwide1.
+
+## Citing MPWide
+We recommend citing MPWide as follows:
+Groen, D, Rieder, S and Portegies Zwart, S 2013. MPWide: a light-weight library for efficient message passing over wide area networks. Journal of Open Research Software 1(1):e9, DOI: http://dx.doi.org/10.5334/jors.ah
+
+BibTeX:
+> @article{mpwideJORS,
+>	author = {Derek Groen and Steven Rieder and Simon Portegies Zwart},
+>	title = {MPWide: a light-weight library for efficient message passing over wide area networks},
+>	journal = {Journal of Open Research Software},
+>	volume = {1},
+>	number = {1},
+>	year = {2013}
+> }
