@@ -24,12 +24,21 @@ Groen, D, Rieder, S and Portegies Zwart, S 2013. MPWide: a light-weight library 
 
 BibTeX:
 `
+
     @article{mpwideJORS,
+
       author = {Groen, D. and Rieder, S. and Portegies Zwart, S.},
+
       title = {MPWide: a light-weight library for efficient message passing over wide area networks},
+
       journal = {Journal of Open Research Software},
+
       volume = {1},
+
       number = {1},
+
       year = {2013}
+
     }
+
 `
