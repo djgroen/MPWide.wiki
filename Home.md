@@ -18,7 +18,8 @@ We provide basic documentation in the paper on MPWide, as well as in the User Ma
 
 ## Citing MPWide
 We recommend citing MPWide as follows:
-Groen, D, Rieder, S and Portegies Zwart, S 2013. MPWide: a light-weight library for efficient message passing over wide area networks. Journal of Open Research Software 1(1):e9, DOI: http://dx.doi.org/10.5334/jors.ah
+
+Groen, D, Rieder, S and Portegies Zwart, S. MPWide: a light-weight library for efficient message passing over wide area networks. Journal of Open Research Software 1(1):e9, 2013. DOI: http://dx.doi.org/10.5334/jors.ah
 
 
 
