@@ -1,6 +1,6 @@
 ![MPWide logo](http://ccs.chem.ucl.ac.uk/~derek/MPWide-small.png)
 
-MPWide is a light-weight communication library for distributed computing. It is specifically developed to allow message passing over long-distance networks using path-specific optimizations.
+MPWide is a light-weight communication library for distributed computing. It is specifically developed to allow message passing over long-distance networks using path-specific optimizations. It has been incorporated in the MUSCLE2 coupling environment, and has been primarily used to parallelize cosmological simulations and bloodflow simulations across sites.
 
 A complete overview of MPWide can be found in our contribution to the Journal of Open Research Software (see http://dx.doi.org/10.5334/jors.ah).
 
@@ -15,6 +15,11 @@ We have also published a paper specifically about MPWide in Computational Scienc
 ## Documentation
 
 We provide basic documentation in the paper on MPWide, as well as in the User Manual supplied with the code. In addition, we have held a tutorial session during the MAPPER Summer School in Barcelona in 2013. The content of that tutorial can be found at: http://www.mapper-project.eu/web/guest/mpwide1.
+
+## Current use
+
+MPWide is embedded in MUSCLE2, which is used for example in the ComPat project (www.compat-project.eu).
+In addition, there are two student projects ongoing which rely on MPWide: one in the area of astrophysics and one on coupling agent-based models.
 
 ## Citing MPWide
 We recommend citing MPWide as follows:
